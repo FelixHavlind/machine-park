@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MachinePark", "MachinePark\MachinePark\MachinePark.csproj", "{9F274778-59A1-447B-99F6-52F57808540E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MachinePark.Client", "MachinePark\MachinePark.Client\MachinePark.Client.csproj", "{2AF864B3-E72A-41B0-A6CA-CF561A06D05A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F274778-59A1-447B-99F6-52F57808540E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F274778-59A1-447B-99F6-52F57808540E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F274778-59A1-447B-99F6-52F57808540E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F274778-59A1-447B-99F6-52F57808540E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AF864B3-E72A-41B0-A6CA-CF561A06D05A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AF864B3-E72A-41B0-A6CA-CF561A06D05A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AF864B3-E72A-41B0-A6CA-CF561A06D05A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AF864B3-E72A-41B0-A6CA-CF561A06D05A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
