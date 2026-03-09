@@ -1,0 +1,36 @@
+@using MachinePark.Client.Services
+@using MachinePark.Shared
+@inject MachineService MachineService
+
+@if (_machines == null)
+{
+    <p> Loading... </p>
+}
+else if (!_machines.Any())
+{
+    <p> No machines found </p>
+}
+else
+{
+    <ul class="list-group">
+        @foreach (var machine in _machines)
+        {
+            <li class="list-group-item flex-row">
+                <div>
+                    <p class="fw-bold"> @machine.Name </p>
+                    <p> @machine.Id </p>
+                </div>
+                @machine.Active
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    private IReadOnlyList<Machine>? _machines;
+
+    protected override void OnInitialized()
+    {
+        _machines = MachineService.GetAllMachine();
+    }
+}

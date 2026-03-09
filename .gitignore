@@ -1,3 +1,5 @@
 .idea
 MachinePark/MachinePark/obj
 MachinePark/MachinePark.Client/obj
+**/bin/**
+**/obj/**

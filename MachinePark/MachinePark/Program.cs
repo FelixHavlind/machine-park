@@ -1,3 +1,4 @@
+using MachinePark.Client.Services;
 using MachinePark.Components;
 
 namespace MachinePark;
@@ -11,6 +12,8 @@ public static class Program
         // Add services to the container.
         builder.Services.AddRazorComponents()
             .AddInteractiveWebAssemblyComponents();
+
+        builder.Services.AddScoped<MachineService>();
 
         var app = builder.Build();
 
